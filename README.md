@@ -3,9 +3,6 @@
 Official MATLAB implementation of the paper:
 
 > **A General Anchor-Based Framework for Scalable Fair Clustering**
-> Shengfei Wei\*, Suyuan Liu\*, Jun Wang, Ke Liang, Miaomiao Li†, Lei Luo†
->
-> \* Equal contribution. † Corresponding authors.
 >
 > arXiv:2511.09889 · [Abstract](https://arxiv.org/abs/2511.09889) · [PDF](https://arxiv.org/pdf/2511.09889)
 
