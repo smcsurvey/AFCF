@@ -59,4 +59,3 @@ If you use this code in your research, please cite:
 ## Contact
 
 Shengfei Wei — weishengfei@nudt.edu.cn
-Lei Luo — l.luo@nudt.edu.cn
